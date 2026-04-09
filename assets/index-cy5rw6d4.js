@@ -1,0 +1,1 @@
+{"id":"/assets/index-cy5rw6d4.js","path":"/assets/index-cy5rw6d4.js","sha":"ef5d96c179ebe467d83d6dc84487d8c76799e7dc","mime_type":"application/javascript","size":142633,"site_id":"ec37e5a3-d329-45ea-9f4d-7ce27e3d61b2","deploy_id":"681a327c7298db7d641bce79"}
